@@ -14,10 +14,10 @@ My main production stack is **C# / .NET**. I am currently learning **Go** throug
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [SODAA Events Service](https://github.com/starsinc1708/sodaa-events-service) | Event ingestion service with idempotent processing, keyset pagination, and optional analytical storage. | Go, gRPC, Kafka, PostgreSQL, ClickHouse |
 | [URL Shortener](https://github.com/starsinc1708/URLShortener) | URL shortening API with visit tracking, distributed caching, service orchestration, and telemetry. | .NET 9, PostgreSQL, Redis, Dapper, Aspire, OpenTelemetry |
-| [HEPHAESTUS](https://github.com/starsinc1708/HEPHAESTUS) | Self-hosted development loop that decomposes goals, runs coding agents, verifies changes, and commits them on isolated branches. | FastAPI, Python, Vue, TypeScript, Docker |
+| [SODAA Events Service](https://github.com/starsinc1708/sodaa-events-service) | Event ingestion service with idempotent processing, keyset pagination, and optional analytical storage. | Go, gRPC, Kafka, PostgreSQL, ClickHouse |
 | [TorrX](https://github.com/starsinc1708/TorrX) | Self-hosted torrent search, download management, and in-browser streaming platform built as several observable services. | Go, React, Redis, MongoDB, OpenTelemetry, Grafana |
+| [HEPHAESTUS](https://github.com/starsinc1708/HEPHAESTUS) | Self-hosted development loop that decomposes goals, runs coding agents, verifies changes, and commits them on isolated branches. | FastAPI, Python, Vue, TypeScript, Docker |
 
 Outside GitHub, I am also building [UnderSec](https://undersec.tech), a personal cybersecurity project that combines results from more than 100 automated checks and helps prioritize remediation work.
 
