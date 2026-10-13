@@ -10,17 +10,6 @@ My main production stack is **C# / .NET**. I am currently learning **Go** throug
 
 > Based in Samara, UTC+4. Open to remote backend roles and relocation.
 
-## Selected work
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [TorrX](https://github.com/starsinc1708/TorrX) | Self-hosted torrent search, download management, and in-browser streaming platform built as several observable services. | Go, React, Redis, MongoDB, OpenTelemetry, Grafana |
-| [HEPHAESTUS](https://github.com/starsinc1708/HEPHAESTUS) | Self-hosted development loop that decomposes goals, runs coding agents, verifies changes, and commits them on isolated branches. | FastAPI, Python, Vue, TypeScript, Docker |
-| [URL Shortener](https://github.com/starsinc1708/URLShortener) | URL shortening API with visit tracking, distributed caching, service orchestration, and telemetry. | .NET 9, PostgreSQL, Redis, Dapper, Aspire, OpenTelemetry |
-| [SODAA Events Service](https://github.com/starsinc1708/sodaa-events-service) | Event ingestion service with idempotent processing, keyset pagination, and optional analytical storage. | Go, gRPC, Kafka, PostgreSQL, ClickHouse |
-
-Outside GitHub, I am also building [UnderSec](https://undersec.tech), a personal cybersecurity project that combines results from more than 100 automated checks and helps prioritize remediation work.
-
 ## Engineering focus
 
 - Event-driven and service-oriented backends: Kafka, gRPC, REST
